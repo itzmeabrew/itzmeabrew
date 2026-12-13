@@ -1,34 +1,21 @@
-<div align="center">
+# 💫 About Me:
+I’m a senior software engineer with a background in Computer Science and Engineering from **Saintgits College of Engineering**. I work mainly with **Java, Spring Boot, Angular, and PostgreSQL**, and enjoy the patient, curious work of modernizing older systems, exploring code with limited documentation, and turning complicated requirements into useful software.<br><br>### 🛠️ What I enjoy building<br><br>- Reliable applications with **Java** and **Spring Boot**<br>- Thoughtful web experiences with **Angular**<br>- Practical solutions backed by **PostgreSQL**<br>- Electronics and hands-on experiments with **microcontrollers** and **RC aircraft**<br><br>### ✈️ Beyond the keyboard<br><br>I’m fascinated by **aerospace, aviation systems, and how machines work**. Amateur astronomy is another favourite—there’s always something new to notice at the telescope, even when the Moon is the destination.<br><br>When I’m off the clock, I’m usually gaming, watching a movie or series, following aviation, or hanging out with my cats. I’m a **Swiftie** and a **Modern Family** fan, and I’m always up for a deep dive into aircraft, motors, control systems, or space.
 
-<h1>Hey, I'm Abrew 👋</h1>
-<p><strong>Senior Software Engineer · Kochi, India</strong></p>
-<p>I turn complex problems into practical software—and love finding out how things work.</p>
 
-</div>
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/abrew_abraham_alex) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/abrew_abraham) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abrewabraham@gmail.com) 
 
----
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-FFFFFF?&style=for-the-badge&logo=opentelemetry&logoColor=black) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=itzmeabrew&theme=aura&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=itzmeabrew&theme=aura&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=itzmeabrew&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-### 👋 A little about me
-
-I’m a senior software engineer with a background in Computer Science and Engineering from **Saintgits College of Engineering**. I work mainly with **Java, Spring Boot, Angular, and PostgreSQL**, and enjoy the patient, curious work of modernizing older systems, exploring code with limited documentation, and turning complicated requirements into useful software.
-
-### 🛠️ What I enjoy building
-
-- Reliable applications with **Java** and **Spring Boot**
-- Thoughtful web experiences with **Angular**
-- Practical solutions backed by **PostgreSQL**
-- Electronics and hands-on experiments with **microcontrollers** and **RC aircraft**
-
-### ✈️ Beyond the keyboard
-
-I’m fascinated by **aerospace, aviation systems, and how machines work**. Amateur astronomy is another favorite—there’s always something new to notice at the telescope, even when the Moon is the destination.
-
-When I’m off the clock, I’m usually gaming, watching a movie or series, following aviation, or hanging out with my cats. I’m a **Swiftie** and a **Modern Family** fan, and I’m always up for a deep dive into aircraft, motors, control systems, or space.
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=itzmeabrew&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=itzmeabrew&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<div align="center">
-
-<em>Curious by nature. Builder by habit.</em>
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
